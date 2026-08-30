@@ -1,0 +1,6 @@
+{
+  "name": "AI Patient Pre-Diagnosis Agent",
+  "description": "AI-powered healthcare triage and appointment booking platform that helps clinics manage overcrowding by assessing patient symptoms before scheduling appointments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
